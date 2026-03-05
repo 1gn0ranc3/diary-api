@@ -117,7 +117,3 @@ http DELETE http://localhost:8000/api/v1/entries/1
 - Для удобной отладки установите `httpie` (`pip install httpie`).
 - Swagger UI доступен на /docs, OpenAPI на /openapi.json.
 
-Замечания:
-- `Dockerfile` использует `libpq-dev` в образе для корректной сборки psycopg2 при необходимости.
-- По умолчанию `docker-compose.yml` запускает `uvicorn` с `--reload` (удобно для разработки). Для продакшена рекомендуем заменить команду на `gunicorn`/`uvicorn` с `--workers` и убрать `--reload`.
-- Для фиксации версий зависимостей используйте `pip freeze > requirements.lock`.
